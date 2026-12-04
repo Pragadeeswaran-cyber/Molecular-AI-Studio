@@ -520,13 +520,13 @@ if page == "🏠 Dashboard":
     st.markdown("""
     ### 👨‍🎓 Developed by
 
-    **PRAGADEESWARAN T**
+    **Leena Prasitha**
 
     Student
 
     SRM Institute of Science and Technology, Tiruchirappalli
 
-    **For queries, contact:** pragadeeswaran1324@gmail.com
+    **For queries, contact:** leenaprasitha@gmail.com.com
     """)
 
     st.divider()
